@@ -1,0 +1,84 @@
+[
+    {
+        "dataset": "01_fund_master.csv",
+        "rows": 40,
+        "columns": 15,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "02_nav_history.csv",
+        "rows": 46000,
+        "columns": 3,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "03_aum_by_fund_house.csv",
+        "rows": 90,
+        "columns": 5,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "04_monthly_sip_inflows.csv",
+        "rows": 48,
+        "columns": 6,
+        "missing_values": 12,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {
+            "yoy_growth_pct": 12
+        }
+    },
+    {
+        "dataset": "05_category_inflows.csv",
+        "rows": 144,
+        "columns": 3,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "06_industry_folio_count.csv",
+        "rows": 21,
+        "columns": 6,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "07_scheme_performance.csv",
+        "rows": 40,
+        "columns": 19,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "08_investor_transactions.csv",
+        "rows": 32778,
+        "columns": 13,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "09_portfolio_holdings.csv",
+        "rows": 322,
+        "columns": 8,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    },
+    {
+        "dataset": "10_benchmark_indices.csv",
+        "rows": 8050,
+        "columns": 3,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "columns_with_missing_values": {}
+    }
+]

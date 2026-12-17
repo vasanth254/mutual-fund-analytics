@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.pyc
+# Exclude raw datasets
+data/raw/*.csv
+
+# Exclude database files
+*.db

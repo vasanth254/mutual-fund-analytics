@@ -1,0 +1,8 @@
+{
+  "fund_master_rows": 40,
+  "nav_history_rows": 46000,
+  "fund_master_unique_codes": 40,
+  "nav_history_unique_codes": 40,
+  "codes_in_master_missing_from_nav_history": [],
+  "validation_passed": true
+}
